@@ -33,4 +33,4 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
-# Nova tentativa após ativar o GitHub Pages.
+# Publicação em execução única por commit; evita artefatos duplicados entre tentativas.
