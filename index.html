@@ -43,10 +43,10 @@
  <div class="tablewrap"><table><thead><tr><th>Data</th><th>Serviço</th><th>Lote</th><th>Observações</th><th>Situação</th><th>Ações</th></tr></thead><tbody id="workRows"></tbody></table></div>
  <div class="notice">Os trabalhos ficam salvos neste navegador e neste computador. Como o portal é público e não possui banco de dados compartilhado, eles não aparecem automaticamente em outros aparelhos ou para outras pessoas.</div>
 </div></section>
-<div class="notice">Informações importadas de uma cópia do banco de dados do Santo Estevan. Este portal é somente para consulta; não permite alterar os registros.</div>
+<div class="notice">Base atualizada em 21/12/2026, a partir do banco de dados do Santo Estevan. Este portal é somente para consulta; não permite alterar os registros.</div>
 </main></div></div>
 <script type="module">
-const encoded=await (await fetch("./data-v49.json.gz.b64")).text();
+const encoded=await (await fetch("./data-v52.json.gz.b64")).text();
 const compressed=Uint8Array.from(atob(encoded.trim()),c=>c.charCodeAt(0));
 const DATA=await new Response(new Blob([compressed]).stream().pipeThrough(new DecompressionStream("gzip"))).json();
 const animals=DATA.animals;
